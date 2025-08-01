@@ -24,6 +24,8 @@ if __name__ == "__main__":
     numeroaevaluar.evaluarNumero()
     sumarelizada = numeroaevaluar.sumar(int(input("ingrese un numero: ")))
     print(f"La suma relizada es: {sumarelizada2}")
+    print("nueva linea")
+    
               
     
         
